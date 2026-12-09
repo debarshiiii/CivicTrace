@@ -237,4 +237,4 @@ MAP_TILE_URL=https://<provider tile address>/{z}/{x}/{y}.png?key={key}
 
 ## 11. Author
 
-CivicTrace was created and built by **Debarshi Patikar**.
+CivicTrace was built by **Debarshi Patikar**.
